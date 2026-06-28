@@ -1,0 +1,37 @@
+# macOS & IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Python & Environments
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.env/
+.venv/
+env/
+*.conda
+
+# Local Testing (Do not push)
+test_run/
+output/
+genomes/
+logs/
+*.checkpoint
+*.tmp
+
+# Bioinformatics Large Files & DB Indices
+*.fna
+*.fa
+*.fasta
+*.faa
+*.ffn
+*.gff
+*.tsv
+*.gz
+*.db
+*.dmnd
+*.idx
+*.mmi
